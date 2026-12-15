@@ -1,0 +1,6 @@
+Website,Order ID,Order Date,Currency,Unit Price,Unit Price Tax,Total Owed,Quantity,Order Status,Payment Instrument Type,Product Name
+Amazon.com,114-3928174-5829103,2026-03-14T16:42:10Z,USD,77.99,6.23,84.22,1,Closed,Visa - 4242,"Wireless Ergonomic Mouse, Black"
+Amazon.com,112-8837162-1192837,2026-02-02T09:15:00Z,USD,29.50,2.43,31.93,1,Closed,Amex - 1008,"4x6 Thermal Shipping Labels (500 Pack)"
+Amazon.com,112-8837162-1192837,2026-02-02T09:15:00Z,USD,12.00,0.96,12.96,2,Closed,Amex - 1008,"Heavy Duty Packing Tape"
+Amazon.com,111-0001112-2223334,2026-01-20T12:00:00Z,USD,19.99,1.60,21.59,1,Cancelled,Visa - 4242,"Canceled Desk Lamp"
+Amazon.com,113-9998887-7776665,2025-11-11T10:30:00Z,USD,45.00,3.60,48.60,1,Closed,Visa - 4242,"=SUM(A1:A2) Laser Toner Cartridge"
