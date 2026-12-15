@@ -1,0 +1,16 @@
+{
+  "name": "amazon-privacy-csv-to-quickbooks",
+  "version": "1.0.0",
+  "description": "Convert Amazon Privacy Data Request Retail.OrderHistory.1.csv into QuickBooks Online & IRS Schedule-C CSV files locally.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "amazon-csv-to-qbo": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
