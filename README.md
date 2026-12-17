@@ -56,6 +56,11 @@ Amazon's Privacy Data Request ZIP **does not include itemized PDF receipts**, ta
 - 2026 Amazon Business Tax Deduction Calculator: https://receiptpack-amazon.vercel.app/amazon-tax-deduction-calculator
 - For Bookkeepers & CPAs (Zero-Password Client Request Templates): https://receiptpack-amazon.vercel.app/for-bookkeepers
 
+## In-Depth Bookkeeping & Reconciliation Guides
+
+- [How to Match "AMZN Mktp US" Charges & Split Shipments in QuickBooks Online](guides/amzn-mktp-us-quickbooks-reconciliation.md) (includes the hidden `amazon.com/cpe/yourpayments/transactions` ledger walkthrough & QBO Split rules)
+- [How to Import `Retail.OrderHistory.1.csv` into QuickBooks Online (Field Mapping, Excel Formulas & Error Fixes)](guides/retail-orderhistory-to-quickbooks.md) (exact 27-col to 4-col mapping, UTC date/sign formulas, and `Digital-Ordering.1.csv` blind spots)
+
 ## License
 
 MIT — see `package.json`. Independent open-source utility; not affiliated with Amazon.com, Inc. or Intuit Inc.
