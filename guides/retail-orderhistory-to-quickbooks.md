@@ -59,7 +59,7 @@ If you prefer cleaning `Retail.OrderHistory.1.csv` yourself in Excel or Google S
 
 If you don't want to wrestle with Excel Pivot Tables and ISO date formulas, I built a zero-dependency MIT open-source converter that implements the exact rules above (`parseCsv`, `normalizeOrderDate`, `Order Status` cancellation filter, `Order ID` grouping, negative sign conversion, and CSV injection sanitization) **strictly inside your browser or Node.js CLI — zero files ever leave your computer**:
 
-- **Browser version (drag & drop `Retail.OrderHistory.1.csv`)**: [https://cicadaca.github.io/amazon-privacy-csv-to-quickbooks/](https://cicadaca.github.io/amazon-privacy-csv-to-quickbooks/)
+- **Instant zero-upload browser tool (drag & drop `Retail.OrderHistory.1.csv`, supports Business/Personal filter & 4-col/3-col QBO)**: [https://receiptpack-amazon.vercel.app/amazon-csv-to-quickbooks-converter](https://receiptpack-amazon.vercel.app/amazon-csv-to-quickbooks-converter)
 - **GitHub source + CLI (`node cli.mjs --in Retail.OrderHistory.1.csv --year 2026 --out-dir ./out`)**: [https://github.com/Cicadaca/amazon-privacy-csv-to-quickbooks](https://github.com/Cicadaca/amazon-privacy-csv-to-quickbooks)
 
 It outputs two ready-to-use files instantly:
