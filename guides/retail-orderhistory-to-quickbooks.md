@@ -55,16 +55,17 @@ If you prefer cleaning `Retail.OrderHistory.1.csv` yourself in Excel or Google S
 
 ---
 
-## Automated Free Option (Zero Upload, 100% Local MIT Open-Source)
+## Automated Free Option: ReceiptPack's Free Local Amazon CSV to QuickBooks Converter (Zero Upload, MIT Open-Source)
 
-If you don't want to wrestle with Excel Pivot Tables and ISO date formulas, I built a zero-dependency MIT open-source converter that implements the exact rules above (`parseCsv`, `normalizeOrderDate`, `Order Status` cancellation filter, `Order ID` grouping, negative sign conversion, and CSV injection sanitization) **strictly inside your browser or Node.js CLI — zero files ever leave your computer**:
+If you don't want to wrestle with Excel Pivot Tables and ISO date formulas, you can use **ReceiptPack's Free Local Amazon CSV to QuickBooks Converter** (full disclosure: I built and open-sourced this MIT utility specifically for `Retail.OrderHistory.1.csv` and `Digital-Ordering.1.csv`). It runs the exact rules above (`parseCsv`, `normalizeOrderDate`, `Order Status` cancellation filter, `Order ID` grouping, negative sign conversion, and CSV formula-injection sanitization) **strictly inside your browser or Node.js CLI — zero files ever leave your computer and zero analytics scripts run on the converter page**:
 
-- **Instant zero-upload browser tool (drag & drop `Retail.OrderHistory.1.csv`, supports Business/Personal filter & 4-col/3-col QBO)**: [https://receiptpack-amazon.vercel.app/amazon-csv-to-quickbooks-converter](https://receiptpack-amazon.vercel.app/amazon-csv-to-quickbooks-converter)
-- **GitHub source + CLI (`node cli.mjs --in Retail.OrderHistory.1.csv --year 2026 --out-dir ./out`)**: [https://github.com/Cicadaca/amazon-privacy-csv-to-quickbooks](https://github.com/Cicadaca/amazon-privacy-csv-to-quickbooks)
+- **Instant Hosted Browser Tool (drag & drop `Retail.OrderHistory.1.csv` or `Digital-Ordering.1.csv`, works offline)**: [https://receiptpack-amazon.vercel.app/amazon-csv-to-quickbooks-converter](https://receiptpack-amazon.vercel.app/amazon-csv-to-quickbooks-converter)
+- **GitHub MIT Source + Node.js CLI (`node cli.mjs --in Retail.OrderHistory.1.csv --year 2026 --out-dir ./out`)**: [https://github.com/Cicadaca/amazon-privacy-csv-to-quickbooks](https://github.com/Cicadaca/amazon-privacy-csv-to-quickbooks)
 
-It outputs two ready-to-use files instantly:
-1. `QuickBooks-Expenses.csv` (exact 4-column QBO Banking upload format)
-2. `ScheduleC-Orders.csv` (grouped order ledger with sales tax, payment method, and suggested Schedule-C category)
+It outputs three ready-to-use files locally in one click (with Year filtering and Business vs. Personal checkboxes):
+1. `Amazon-QuickBooks-4Col.csv` (exact 4-column QBO Banking upload format)
+2. `Amazon-QuickBooks-3Col.csv` (3-column QBO fallback format)
+3. `Amazon-ScheduleC-Orders.csv` (grouped order ledger with sales tax, payment method, and suggested IRS Schedule-C category)
 
 ---
 
@@ -76,7 +77,7 @@ Even after converting `Retail.OrderHistory.1.csv` cleanly into QuickBooks Online
 2. **Digital orders are NOT in `Retail.OrderHistory.1.csv`**: Kindle business books, software licenses, and Prime subscriptions live in a separate folder/file inside the Privacy ZIP (`Digital-Ordering.1.csv` / `Digital Items`), so relying only on `Retail.OrderHistory.1.csv` routinely misses deductible digital purchases.
 
 ### When You Also Need Searchable PDF Receipts + Digital Orders Without Waiting 5 Days
-If you need itemized, Ctrl+F searchable PDF receipts, an **All-in-One Merged CPA Tax Binder PDF**, Business vs. Personal checkbox filtering, and both physical + digital orders included automatically (zero Amazon password, zero cloud upload), you can test the free 5-order preview of our 100% browser-local Chrome/Edge extension:
+If you need itemized, Ctrl+F searchable PDF receipt summaries, an **All-in-One Merged CPA Tax Binder PDF**, Business vs. Personal checkbox filtering, Gift Card `$0.00` economic-spend preservation, and both physical + `D01-...` digital orders included automatically (zero Amazon password, zero cloud upload), you can test the free 5-order preview of our 100% browser-local Chrome/Edge extension:
 
-- [ReceiptPack for Amazon (Chrome Web Store)](https://chromewebstore.google.com/detail/receipt-order-history-dow/ckankpobjpjkeabbegopjnehafgpndic) — Free full-year scan + 5 receipts; `$19` one-time 2026 pass (`$29` all years, no monthly subscription). *Note: built for US `amazon.com` personal accounts only; large 150+ order batches use built-in rate-limit pacing and auto-resume.*
+- **ReceiptPack for Amazon** (*Receipt & Order History Downloader for Amazon*): [Chrome Web Store](https://chromewebstore.google.com/detail/ckankpobjpjkeabbegopjnehafgpndic) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/lgggnecbhopacgbappfgpalehbiepkmj) — Free full-year order lookup + 5 complete receipts; **$19 one-time** for 2026 or **$29 one-time** for all years (+ applicable tax, no monthly subscription, unconditional 7-day refund via Gumroad / Unpack Tools). *Note: built for US `amazon.com` personal accounts only; large 150+ order batches use built-in rate-limit pacing and auto-resume.*
 - Bookkeepers collecting receipts from clients can also share our zero-password client walkthrough: [https://receiptpack-amazon.vercel.app/for-bookkeepers](https://receiptpack-amazon.vercel.app/for-bookkeepers).
