@@ -61,6 +61,13 @@ Once you know what the charge was actually for, use the matching QBO workflow be
   2. Export **only** the confirmed business Amazon orders.
   3. Record them in QBO as Expenses paid from **Owner's Contribution / Personal Funds** (Equity) — or **Due to Owner** (Liability) if the company reimburses the owner — and attach the itemized PDF receipts.
 
+### Scenario D: Business Purchases Paid Partially or Fully with Amazon Gift Cards / Rewards Points (`Grand Total: $0.00` Trap)
+- **Why this trips people up on Schedule C**: When you buy `$120.00` of deductible office supplies using a `$120.00` Amazon Gift Card (or `$50.00` Gift Card + `$70.00` business card), Amazon's printable order summary often prints **`Grand Total: $0.00`** (or only `$70.00`), while your bank feed shows either **nothing** or **`-$70.00`**.
+- **Correct QBO / Schedule-C workflow** *(confirm with your CPA)*:
+  1. The deductible expense is the **full economic cost of the business items plus sales tax (`$120.00`)**, not the `$0.00` card charge (assuming the gift card was funded with business cash or personal funds contributed to the business — not an untaxed promo credit).
+  2. Record the `$120.00` expense to the appropriate Schedule-C category: match the `$70.00` card charge to the bank feed (if split-paid) and credit the `$50.00` (or full `$120.00`) gift-card portion to **Amazon Gift Card Balance** (asset) or **Owner's Contribution** (equity).
+  3. Attach the itemized receipt showing item subtotal, tax, and gift card applied — and if you export in bulk, use a tool like **ReceiptPack** that preserves the full economic item & tax spend alongside the card-charged total instead of zeroing out Gift-Card-funded orders to `$0.00`.
+
 ---
 
 ## Step 3: Scaling From 5 Charges to 100+ Year-End `AMZN Mktp US` Lines (Honest Tool Options)
@@ -70,15 +77,15 @@ If you only have **under 15 business orders**, stick to Step 1 (`/cpe/yourpaymen
 When you have **50 to 300+ Amazon orders** across a full tax year, clicking into individual orders to decode `AMZN Mktp US` lines and save itemized PDFs takes hours. Here are the two zero-password options (full disclosure: I built both tools specifically for US personal Amazon accounts):
 
 1. **Free Open-Source Route (CSV only, if you already waited 1–5 days for Amazon's Privacy ZIP)**:
-   - Request your order data via **Account -> Request Your Data -> Your Orders**, then convert `Retail.OrderHistory.1.csv` into a clean 4-column QuickBooks Online CSV + Schedule-C ledger locally in your browser (zero upload, MIT license): [amazon-privacy-csv-to-quickbooks](https://cicadaca.github.io/amazon-privacy-csv-to-quickbooks/).
+   - Request your order data via **Account -> Request Your Data -> Your Orders**, then convert `Retail.OrderHistory.1.csv` (or `Digital-Ordering.1.csv`) into a clean 4-column QuickBooks Online CSV + Schedule-C ledger locally in your browser (zero upload, zero analytics, MIT license): [ReceiptPack Free Local Amazon CSV to QuickBooks Converter](https://receiptpack-amazon.vercel.app/amazon-csv-to-quickbooks-converter) ([GitHub Source](https://github.com/Cicadaca/amazon-privacy-csv-to-quickbooks)).
    - *Limitation*: Amazon's Privacy ZIP contains **zero PDF receipts** and puts digital orders in a separate file.
 2. **Instant Local PDF + Itemized CSV Route (Zero Amazon Password)**:
-   - [ReceiptPack for Amazon (Chrome Web Store)](https://chromewebstore.google.com/detail/receipt-order-history-dow/ckankpobjpjkeabbegopjnehafgpndic) runs 100% locally inside your already signed-in `amazon.com` tab (no Amazon password, no cloud upload).
-   - It scans both physical and digital orders, lets you uncheck personal purchases in a full-tab **Tax Workspace**, and exports:
-     - **Ctrl+F searchable individual PDF receipts** + an **All-in-One Merged CPA Tax Binder PDF** (stamped with Schedule-C category, order ID, and item details)
+   - **ReceiptPack for Amazon** ([Chrome Web Store](https://chromewebstore.google.com/detail/ckankpobjpjkeabbegopjnehafgpndic) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/lgggnecbhopacgbappfgpalehbiepkmj)) runs 100% locally inside your already signed-in `amazon.com` tab (no Amazon password, no cloud upload).
+   - It scans both physical and `D01-...` digital orders, preserves full economic spend on Gift-Card-funded business orders (even when Amazon prints `Grand Total: $0.00`), lets you uncheck personal purchases in a full-tab **Business Orders** picker, and exports:
+     - **Ctrl+F searchable individual PDF receipt summaries** + an **All-in-One Merged CPA Tax Binder PDF** (stamped with Schedule-C category, order ID, and item details)
      - **3 CSVs** including a **QuickBooks Online 4-column expense CSV** containing real item names, Order IDs, and **payment card last 4 digits** so you can decode and match bank feed lines in seconds.
-   - *Honest limitation*: ReceiptPack exports **order-level** invoices, itemized products, and card last-4 digits — it does not scrape Amazon's separate split-shipment card-charge ledger (`/cpe/yourpayments/transactions`). For split-shipment orders, use `/cpe/yourpayments/transactions` to grab the Order ID and immediately pull the matching itemized PDF from your ReceiptPack binder.
-   - *Pricing*: Free full-year scan + 5 receipts preview; `$19` one-time for unlimited 2026 exports (`$29` all years, no monthly subscription). Bookkeepers can send clients a zero-password handoff sheet at [receiptpack-amazon.vercel.app/for-bookkeepers](https://receiptpack-amazon.vercel.app/for-bookkeepers).
+   - *Honest limitation*: ReceiptPack exports **order-level** receipt summaries, itemized products, and card last-4 digits — it does not scrape Amazon's separate split-shipment card-charge ledger (`/cpe/yourpayments/transactions`). For split-shipment orders, use `/cpe/yourpayments/transactions` to grab the Order ID and immediately pull the matching itemized PDF from your ReceiptPack binder.
+   - *Pricing*: Free full-year order lookup + 5 receipts preview; **$19 one-time** for unlimited 2026 exports (**$29 one-time** all years, + applicable tax, no monthly subscription, unconditional 7-day refund via Gumroad / Unpack Tools). Bookkeepers can send clients a zero-password handoff sheet at [receiptpack-amazon.vercel.app/for-bookkeepers](https://receiptpack-amazon.vercel.app/for-bookkeepers).
 
 ---
 
